@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBT Security : Expert en Systèmes de Sécurité & Surveillance (Belgique)</title>
+    <meta name="description" content="BBT Security sécurise les entreprises et habitations depuis 30 ans. Installation d'alarmes, caméras, détection incendie et offre SecuRent. Partenaire de votre sérénité.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            green: '#009a49',
+                            dark: '#1a1a1a',
+                            gold: '#d97706',
+                            light: '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1564069114553-7215e1ff1890?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-600 antialiased bg-white flex flex-col min-h-screen">
+
+    <!-- HEADER -->
+    <header>
+        <div class="bg-brand-dark text-slate-300 py-2 text-xs">
+            <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+                <div class="flex gap-4">
+                    <span class="flex items-center"><i class="fas fa-certificate text-brand-green mr-2"></i>Agréé INCERT</span>
+                    <span class="flex items-center hidden sm:flex"><i class="fas fa-user-shield text-brand-green mr-2"></i>Ministère Intérieur : 20 0543033</span>
+                </div>
+                <div class="font-bold text-white">
+                    <a href="tel:+3271373373"><i class="fas fa-phone-alt text-brand-green mr-2"></i>071 373 373</a>
+                </div>
+            </div>
+        </div>
+        <nav class="bg-white shadow-md sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-20 items-center">
+                    <a href="index.html" class="flex items-center gap-2 group">
+                        <i class="fas fa-shield-alt text-4xl text-brand-green"></i>
+                        <div class="flex flex-col">
+                            <span class="font-heading font-extrabold text-2xl text-brand-dark leading-none tracking-tighter">bbt</span>
+                            <span class="font-heading font-bold text-xs text-brand-dark uppercase tracking-widest leading-none">SECURITY</span>
+                        </div>
+                    </a>
+                    <div class="hidden lg:flex items-center space-x-6">
+                        <a href="landing-alarme.html" class="text-slate-700 hover:text-brand-green font-semibold text-sm uppercase transition">Alarmes</a>
+                        <a href="landing-cameras.html" class="text-slate-700 hover:text-brand-green font-semibold text-sm uppercase transition">Caméras</a>
+                        <a href="landing-incendie.html" class="text-slate-700 hover:text-brand-green font-semibold text-sm uppercase transition">Incendie</a>
+                        <a href="landing-securent.html" class="text-brand-gold hover:text-yellow-600 font-bold text-sm uppercase transition flex items-center gap-1"><i class="fas fa-crown"></i> SecuRent</a>
+                        <a href="#contact" class="bg-brand-green text-white px-5 py-2 rounded hover:bg-green-700 transition font-bold shadow-md transform hover:scale-105">Devis Gratuit</a>
+                    </div>
+                     <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden text-slate-700 p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 absolute w-full shadow-xl">
+                <div class="px-4 py-4 space-y-3">
+                    <a href="landing-alarme.html" class="block font-medium text-slate-700 hover:text-brand-green">Nos Alarmes</a>
+                    <a href="landing-cameras.html" class="block font-medium text-slate-700 hover:text-brand-green">Nos Caméras</a>
+                    <a href="landing-incendie.html" class="block font-medium text-slate-700 hover:text-brand-green">Incendie</a>
+                    <a href="landing-securent.html" class="block font-bold text-brand-gold">Offre SecuRent</a>
+                    <a href="#contact" class="block w-full text-center bg-brand-green text-white py-3 rounded font-bold">Contactez-nous</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow">
+        <!-- HERO -->
+        <section class="hero-bg h-[600px] flex items-center justify-center relative text-center px-4">
+            <div class="max-w-4xl mx-auto text-white z-10">
+                <h1 class="font-heading text-3xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                    Partenaire global de <br/> votre sécurité
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 font-light opacity-90">
+                    Installation, maintenance et location de systèmes électroniques depuis 30 ans.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="landing-alarme.html" class="bg-brand-green text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-green-700 transition shadow-lg">
+                        Installation (Achat)
+                    </a>
+                    <a href="landing-securent.html" class="bg-white text-brand-dark font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-100 transition shadow-lg border-2 border-brand-gold">
+                        <i class="fas fa-crown text-brand-gold mr-2"></i>Location (SecuRent)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION COMPARATIF D'OFFRES -->
+        <section class="py-20 px-4 bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-brand-green font-bold uppercase tracking-widest text-sm mb-2">Votre Budget, Vos Choix</h2>
+                    <h3 class="font-heading text-3xl md:text-4xl font-bold text-slate-800">Deux modes d'acquisition, une même qualité BBT</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Option Classique -->
+                    <div class="border rounded-2xl p-8 hover:shadow-xl transition relative group">
+                        <div class="absolute top-0 right-0 bg-brand-green text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">POPULAIRE</div>
+                        <h4 class="font-heading text-2xl font-bold text-brand-dark mb-4">Installation Classique</h4>
+                        <p class="text-sm text-slate-500 mb-6">Vous devenez propriétaire de votre matériel. Idéal pour les rénovations résidentielles.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center"><i class="fas fa-check text-brand-green mr-3"></i> Investissement unique</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-green mr-3"></i> Contrat de maintenance annuel</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-green mr-3"></i> Garantie standard</li>
+                        </ul>
+                        <a href="landing-alarme.html" class="block text-center border-2 border-brand-green text-brand-green font-bold py-3 rounded-lg hover:bg-brand-green hover:text-white transition">Choisir l'achat</a>
+                    </div>
+
+                    <!-- Option SecuRent -->
+                    <div class="border-2 border-brand-gold rounded-2xl p-8 hover:shadow-xl transition relative bg-orange-50/30">
+                        <div class="absolute top-0 right-0 bg-brand-gold text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">OFFRE PREMIUM</div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <h4 class="font-heading text-2xl font-bold text-brand-dark">SecuRent</h4>
+                            <span class="text-xs bg-slate-200 px-2 py-0.5 rounded text-slate-600">by BBT</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-6">Louez votre tranquillité. Idéal pour les entreprises et ceux qui veulent le top technologique.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> <strong>0€</strong> d'investissement initial</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Matériel remplacé tous les 5 ans</li>
+                            <li class="flex items-center"><i class="fas fa-check text-brand-gold mr-3"></i> Garantie omnium totale</li>
+                        </ul>
+                        <a href="landing-securent.html" class="block text-center bg-brand-gold text-white font-bold py-3 rounded-lg hover:bg-yellow-600 transition shadow-md">Découvrir la location</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES RAPIDES -->
+        <section class="py-16 px-4 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto text-center">
+                <h3 class="font-bold text-xl mb-8">Nos domaines d'intervention techniques</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <a href="landing-alarme.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                        <i class="fas fa-shield-alt text-3xl text-slate-400 group-hover:text-brand-green mb-2"></i>
+                        <p class="font-bold mt-2">Alarme Intrusion</p>
+                    </a>
+                    <a href="landing-cameras.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                        <i class="fas fa-video text-3xl text-slate-400 group-hover:text-brand-green mb-2"></i>
+                        <p class="font-bold mt-2">Vidéosurveillance</p>
+                    </a>
+                    <a href="landing-incendie.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                        <i class="fas fa-fire-extinguisher text-3xl text-slate-400 group-hover:text-brand-green mb-2"></i>
+                        <p class="font-bold mt-2">Détection Incendie</p>
+                    </a>
+                    <a href="landing-fumigenes.html" class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group">
+                        <i class="fas fa-cloud text-3xl text-slate-400 group-hover:text-brand-green mb-2"></i>
+                        <p class="font-bold mt-2">Fumigènes</p>
+                    </a>
+                    <a href="landing-exterieur.html" class="col-span-2 md:col-span-4 bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition group mt-4 md:mt-0">
+                        <i class="fas fa-tree text-3xl text-slate-400 group-hover:text-brand-green mb-2"></i>
+                        <p class="font-bold mt-2">Détection Extérieure</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="bg-brand-dark text-slate-400 py-12 text-sm border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+            <div>
+                <h5 class="text-white font-bold text-lg mb-4">BBT Security</h5>
+                <p class="mb-4">Votre partenaire global en sécurité électronique. Achat, installation et location via SecuRent.</p>
+                <p>Siège : Chaussée de Bruxelles 120b, 6040 Jumet</p>
+            </div>
+            <div>
+                <h5 class="text-white font-bold text-lg mb-4">Contact Rapide</h5>
+                <p class="mb-2"><i class="fas fa-phone mr-2 text-brand-green"></i> <a href="tel:+3271373373" class="hover:text-white">+32 (0)71 373 373</a></p>
+                <p><i class="fas fa-envelope mr-2 text-brand-green"></i> <a href="mailto:info@bbt-security.be" class="hover:text-white">info@bbt-security.be</a></p>
+            </div>
+            <div>
+                <h5 class="text-white font-bold text-lg mb-4">Navigation</h5>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-brand-green">Accueil</a></li>
+                    <li><a href="landing-alarme.html" class="hover:text-brand-green">Alarme</a></li>
+                    <li><a href="landing-securent.html" class="hover:text-brand-gold font-bold">SecuRent (Location)</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center mt-8 pt-8 border-t border-slate-800 text-xs">
+            &copy; 2024 Brabant Electronics sprl.
+        </div>
+    </footer>
+</body>
+</html>

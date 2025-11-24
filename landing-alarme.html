@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installation Alarme Maison & Entreprise | BBT Security</title>
+    <meta name="description" content="Protégez votre domicile avec nos systèmes d'alarme intrusion (Risco). Installation professionnelle, application mobile et levée de doute. Devis gratuit.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { colors: { brand: { green: '#009a49', dark: '#1a1a1a' } }, fontFamily: { sans: ['Roboto'], heading: ['Montserrat'] } }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-600 font-sans">
+
+    <!-- NAV SIMPLIFIÉE POUR LANDING PAGE -->
+    <nav class="bg-white shadow py-4 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <i class="fas fa-shield-alt text-3xl text-brand-green"></i>
+                <span class="font-heading font-bold text-xl text-brand-dark">BBT<span class="text-xs ml-1 uppercase">ALARMES</span></span>
+            </a>
+            <a href="#devis" class="bg-brand-green text-white px-6 py-2 rounded-full font-bold hover:bg-green-700 transition">Devis Gratuit</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION ALARME -->
+    <header class="relative bg-slate-900 text-white py-20 lg:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1558002038-1091a1661116?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h1 class="font-heading text-4xl lg:text-5xl font-extrabold mb-6">Protégez ce qui compte vraiment.</h1>
+            <p class="text-xl mb-8 text-slate-200">Systèmes d'alarme intrusion filaires et sans-fil avec pilotage Smartphone.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <div class="bg-white/10 backdrop-blur px-4 py-2 rounded flex items-center gap-2"><i class="fas fa-check text-brand-green"></i> Agréé INCERT</div>
+                <div class="bg-white/10 backdrop-blur px-4 py-2 rounded flex items-center gap-2"><i class="fas fa-check text-brand-green"></i> App Mobile</div>
+                <div class="bg-white/10 backdrop-blur px-4 py-2 rounded flex items-center gap-2"><i class="fas fa-check text-brand-green"></i> 30 Ans d'expertise</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ARGUMENTS -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="font-heading text-3xl font-bold text-brand-dark mb-6">Technologie Risco LightSYS</h2>
+                <p class="mb-4">Nous installons les références du marché. Fini les fausses alarmes et les systèmes compliqués.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-start"><i class="fas fa-mobile-alt text-brand-green text-xl mt-1 mr-3"></i><div><strong>Contrôle total</strong><p class="text-sm">Armez et désarmez votre système depuis votre iPhone ou Android, où que vous soyez.</p></div></li>
+                    <li class="flex items-start"><i class="fas fa-camera text-brand-green text-xl mt-1 mr-3"></i><div><strong>Levée de doute visuelle</strong><p class="text-sm">En cas d'alerte, recevez une photo immédiate pour vérifier s'il s'agit d'une intrusion ou d'une erreur.</p></div></li>
+                    <li class="flex items-start"><i class="fas fa-dog text-brand-green text-xl mt-1 mr-3"></i><div><strong>Compatible Animaux</strong><p class="text-sm">Nos détecteurs savent faire la différence entre votre chat et un cambrioleur.</p></div></li>
+                </ul>
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-2xl border-4 border-slate-100">
+                <img src="https://images.unsplash.com/photo-1557324232-b8917d3c3d63?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Application alarme smartphone" class="w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FORM -->
+    <section id="devis" class="bg-slate-50 py-16 px-4">
+        <div class="max-w-xl mx-auto bg-white rounded-xl shadow-lg p-8">
+            <h3 class="text-2xl font-bold text-center mb-6 text-brand-dark">Demander une étude gratuite</h3>
+            <form onsubmit="event.preventDefault(); alert('Demande envoyée !');">
+                <div class="space-y-4">
+                    <input type="text" placeholder="Nom complet" class="w-full border border-slate-300 rounded p-3 focus:outline-none focus:border-brand-green" required>
+                    <input type="tel" placeholder="Numéro de téléphone" class="w-full border border-slate-300 rounded p-3 focus:outline-none focus:border-brand-green" required>
+                    <input type="email" placeholder="Email" class="w-full border border-slate-300 rounded p-3 focus:outline-none focus:border-brand-green" required>
+                    <select class="w-full border border-slate-300 rounded p-3 bg-white">
+                        <option>Maison Particulière</option>
+                        <option>Entreprise / Bureau</option>
+                        <option>Commerce</option>
+                    </select>
+                    <button class="w-full bg-brand-green text-white font-bold py-4 rounded hover:bg-green-700 transition">Recevoir mon devis</button>
+                    <p class="text-xs text-center text-slate-400 mt-2">Vos données restent confidentielles.</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-slate-500 py-6 text-center text-sm mt-auto">
+        <a href="index.html" class="hover:text-white underline">Retour au site principal</a>
+    </footer>
+</body>
+</html>
